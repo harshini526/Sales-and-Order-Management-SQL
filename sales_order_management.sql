@@ -84,3 +84,4 @@ GROUP BY p.product_name;
 SELECT product_name, stock
 FROM Products
 WHERE stock < 20;
+
